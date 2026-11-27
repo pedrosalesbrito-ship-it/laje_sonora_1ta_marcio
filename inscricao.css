@@ -234,3 +234,17 @@ h3 {
     accent-color: var(--caixa-dagua);
 }
 
+
+@media (max-width: 800px) {
+    .inscricao,
+    .linha,
+    .rodape-colunas {
+        flex-direction: column;
+    }
+
+    .titulo-pagina {
+        font-size: 96px;
+    }
+}
+
+

@@ -238,3 +238,17 @@ h3 {
 }
 
 
+@media (max-width: 800px) {
+    .cartazes,
+    .passos,
+    .rodape-colunas {
+        flex-direction: column;
+    }
+
+    .cartaz-principal h1 {
+        font-size: 84px;
+    }
+}
+
+
+
